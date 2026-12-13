@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review Insights</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <style>
+    :root {
+      --bg: #09090b;
+      --card: #0c0c0f;
+      --border: #27272a;
+      --border-subtle: #27272a;
+      --text: #fafafa;
+      --muted: #a1a1aa;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 Inter, Arial, sans-serif; }
+    .container { max-width: 1360px; margin: 0 auto; padding: 28px 40px 48px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+    h1 { margin: 0; font-size: 20px; letter-spacing: -.02em; }
+    .tabs { display: flex; gap: 6px; }
+    .tab { border: 1px solid transparent; background: transparent; color: var(--muted); border-radius: 7px; padding: 8px 12px; cursor: pointer; }
+    .tab.active { background: var(--card); border-color: var(--border); color: var(--text); }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+    .metric, .panel { background: var(--card); border: 1px solid var(--border); border-radius: 10px; }
+    .metric { padding: 20px 22px; }
+    .metric-label { color: var(--muted); font-size: 12px; }
+    .metric-value { margin-top: 3px; font-size: 28px; font-weight: 700; }
+    .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .panel { padding: 18px; min-height: 360px; }
+    .panel-title { font-size: 13px; font-weight: 600; }
+    .panel-subtitle { color: var(--muted); font-size: 11px; margin: 3px 0 10px; }
+    .filters { display: grid; grid-template-columns: 1fr 2fr; gap: 14px; margin-bottom: 18px; }
+    label { display: block; color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+    select, input { width: 100%; height: 40px; padding: 0 12px; border-radius: 7px; border: 1px solid var(--border); background: var(--card); color: var(--text); }
+    input::placeholder { color: #66666f; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; table-layout: fixed; }
+    th { text-align: left; color: var(--muted); text-transform: uppercase; font-size: 10px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+    td { padding: 10px 12px; border-bottom: 1px solid #1d1d20; vertical-align: top; overflow-wrap: anywhere; }
+    th:nth-child(1), td:nth-child(1) { width: 14%; }
+    th:nth-child(2), td:nth-child(2) { width: 12%; }
+    th:nth-child(3), td:nth-child(3) { width: 15%; }
+    th:nth-child(4), td:nth-child(4) { width: 17%; }
+    .badge { display: inline-block; border-radius: 6px; padding: 2px 8px; font-weight: 600; color: #60a5fa; background: rgba(37,99,235,.12); }
+    .yes { color: #22c55e; background: rgba(34,197,94,.10); }
+    .no { color: #ef4444; background: rgba(239,68,68,.10); }
+    .unknown { color: #f59e0b; background: rgba(245,158,11,.12); }
+    .hidden { display: none; }
+    #status { color: var(--muted); padding: 40px 0; }
+    @media (max-width: 800px) {
+      .container { padding: 20px 16px 40px; }
+      .metrics { grid-template-columns: 1fr 1fr; }
+      .charts, .filters { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Review Insights</h1>
+      <nav class="tabs">
+        <button class="tab active" data-tab="overview">Overview</button>
+        <button class="tab" data-tab="reviews">Review Explorer</button>
+      </nav>
+    </header>
+
+    <div id="status">Loading reviews...</div>
+
+    <main id="app" class="hidden">
+      <section id="overview">
+        <div class="metrics">
+          <div class="metric"><div class="metric-label">Total reviews</div><div class="metric-value" id="total"></div></div>
+          <div class="metric"><div class="metric-label">Recommend</div><div class="metric-value" id="recommend"></div></div>
+          <div class="metric"><div class="metric-label">Do not recommend</div><div class="metric-value" id="notRecommend"></div></div>
+          <div class="metric"><div class="metric-label">Customer service</div><div class="metric-value" id="service"></div></div>
+        </div>
+        <div class="charts">
+          <div class="panel"><div class="panel-title">Issue distribution</div><div class="panel-subtitle">Extracted issue type across all reviews</div><div id="issueChart" style="height:300px"></div></div>
+          <div class="panel"><div class="panel-title">Recommendation sentiment</div><div class="panel-subtitle">Whether the review expresses a recommendation</div><div id="recommendChart" style="height:300px"></div></div>
+        </div>
+      </section>
+
+      <section id="reviews" class="hidden">
+        <div class="filters">
+          <div><label for="issueFilter">Issue type</label><select id="issueFilter"></select></div>
+          <div><label for="search">Search review text</label><input id="search" type="search" placeholder="Type a keyword..."></div>
+        </div>
+        <div class="panel">
+          <div class="panel-title">Extracted reviews</div>
+          <div class="panel-subtitle" id="matchCount"></div>
+          <div style="overflow-x:auto">
+            <table>
+              <thead><tr><th>Issue</th><th>Recommend</th><th>Customer service</th><th>Product</th><th>Review</th></tr></thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    let data = [];
+    const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
+    })[char]);
+    const countValue = (items, column, value) => items.filter(row => row[column] === value).length;
+    const badgeClass = value => value === "yes" ? "yes" : value === "no" ? "no" : "unknown";
+
+    function renderRows() {
+      const issue = document.getElementById("issueFilter").value;
+      const search = document.getElementById("search").value.trim().toLowerCase();
+      let filtered = data;
+      if (issue !== "All") filtered = filtered.filter(row => row.issue_type === issue);
+      if (search) filtered = filtered.filter(row => String(row.review_text || "").toLowerCase().includes(search));
+
+      document.getElementById("matchCount").textContent = `${filtered.length.toLocaleString()} matching rows`;
+      document.getElementById("rows").innerHTML = filtered.slice(0, 100).map(row => `
+        <tr>
+          <td><span class="badge">${escapeHtml(row.issue_type)}</span></td>
+          <td><span class="badge ${badgeClass(row.would_recommend)}">${escapeHtml(row.would_recommend)}</span></td>
+          <td><span class="badge ${badgeClass(row.mentions_customer_service)}">${escapeHtml(row.mentions_customer_service)}</span></td>
+          <td>${escapeHtml(row.product_name)}</td>
+          <td>${escapeHtml(row.review_text)}</td>
+        </tr>`).join("");
+    }
+
+    function renderCharts() {
+      const issueCounts = {};
+      const recommendCounts = {};
+      data.forEach(row => {
+        const issue = row.issue_type || "Unknown";
+        const recommend = row.would_recommend || "unknown";
+        issueCounts[issue] = (issueCounts[issue] || 0) + 1;
+        recommendCounts[recommend] = (recommendCounts[recommend] || 0) + 1;
+      });
+
+      const issueNames = Object.keys(issueCounts).sort();
+      Plotly.newPlot("issueChart", [{
+        type: "bar", x: issueNames, y: issueNames.map(name => issueCounts[name]),
+        marker: { color: "#2563eb" }
+      }], {
+        paper_bgcolor: "rgba(0,0,0,0)", plot_bgcolor: "rgba(0,0,0,0)",
+        font: { color: "#a1a1aa", size: 11 }, margin: { l: 35, r: 5, t: 8, b: 90 },
+        xaxis: { tickangle: -25, gridcolor: "#27272a" }, yaxis: { gridcolor: "#27272a" }
+      }, { displayModeBar: false, responsive: true });
+
+      const recommendNames = Object.keys(recommendCounts);
+      Plotly.newPlot("recommendChart", [{
+        type: "pie", labels: recommendNames, values: recommendNames.map(name => recommendCounts[name]),
+        hole: .68, marker: { colors: ["#22c55e", "#ef4444", "#f59e0b"] }
+      }], {
+        paper_bgcolor: "rgba(0,0,0,0)", plot_bgcolor: "rgba(0,0,0,0)",
+        font: { color: "#a1a1aa", size: 11 }, margin: { l: 20, r: 20, t: 8, b: 20 },
+        showlegend: true
+      }, { displayModeBar: false, responsive: true });
+    }
+
+    document.querySelectorAll(".tab").forEach(button => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(tab => tab.classList.remove("active"));
+        button.classList.add("active");
+        const showReviews = button.dataset.tab === "reviews";
+        document.getElementById("overview").classList.toggle("hidden", showReviews);
+        document.getElementById("reviews").classList.toggle("hidden", !showReviews);
+      });
+    });
+
+    Papa.parse("reviews_extracted.csv", {
+      download: true,
+      header: true,
+      skipEmptyLines: true,
+      complete: result => {
+        data = result.data;
+        document.getElementById("status").classList.add("hidden");
+        document.getElementById("app").classList.remove("hidden");
+        document.getElementById("total").textContent = data.length.toLocaleString();
+        document.getElementById("recommend").textContent = countValue(data, "would_recommend", "yes").toLocaleString();
+        document.getElementById("notRecommend").textContent = countValue(data, "would_recommend", "no").toLocaleString();
+        document.getElementById("service").textContent = countValue(data, "mentions_customer_service", "yes").toLocaleString();
+
+        const issues = ["All", ...new Set(data.map(row => row.issue_type).filter(Boolean).sort())];
+        document.getElementById("issueFilter").innerHTML = issues.map(issue =>
+          `<option value="${escapeHtml(issue)}">${escapeHtml(issue)}</option>`).join("");
+        document.getElementById("issueFilter").addEventListener("change", renderRows);
+        document.getElementById("search").addEventListener("input", renderRows);
+        renderRows();
+        renderCharts();
+      },
+      error: () => {
+        document.getElementById("status").textContent = "Unable to load reviews_extracted.csv.";
+      }
+    });
+  </script>
+</body>
+</html>

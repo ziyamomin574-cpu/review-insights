@@ -31,7 +31,7 @@ From the project directory, run:
 streamlit run app.py
 ```
 
-The dashboard reads `reviews_extracted.csv`. The current `DATA_PATH` in `app.py` points to the original local Windows path, so update it to the location of `reviews_extracted.csv` when running this project from another computer or folder.
+The dashboard reads `reviews_extracted.csv` relative to `app.py`, so it works from other computers and deployment environments.
 
 ## Extract review insights
 

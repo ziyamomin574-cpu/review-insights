@@ -1,11 +1,12 @@
 import html
+from pathlib import Path
 
 import pandas as pd
 import plotly.express as px
 import streamlit as st
 
 
-DATA_PATH = "C:\\Users\\ziya samir momin\\Downloads\\review-insights\\reviews_extracted.csv"
+DATA_PATH = Path(__file__).resolve().parent / "reviews_extracted.csv"
 
 st.set_page_config(
     page_title="Review Insights",
