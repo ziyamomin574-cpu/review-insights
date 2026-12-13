@@ -28,6 +28,8 @@ jobs:
           cp index.html _site/index.html
           cp reviews_extracted.csv _site/reviews_extracted.csv
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
