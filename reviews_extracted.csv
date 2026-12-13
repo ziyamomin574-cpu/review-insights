@@ -1,0 +1,341 @@
+review_id,product_category,product_name,rating,review_text,issue_type,would_recommend,mentions_customer_service
+R5001,Rugs,area rug,4,"We get compliments on it all the time. We have had it for a month now. We put it together in about 20 minutes, the instructions were clear. Still deciding whether to keep it.",none,not_stated,no
+R5003,Furniture,nightstand,2,We get compliments on it all the time. Nothing was missing from the box. The drawer runners broke the second week. Customer service sent a replacement part within a week. The cat has already claimed it. Save your money and look elsewhere.,missing_parts,no,yes
+R5005,Bedding,weighted blanket,4,"Ordered during the holiday sale. The drawer runners broke the second week. It showed up with a long scratch across the top, clearly from the trip here. Looks great in our bedroom. Already ordered a second one for the guest room.",damaged_in_shipping,yes,no
+R5006,Bedding,comforter set,5,My husband was skeptical but even he likes it. It does the job.,none,not_stated,no
+R5007,Lighting,table lamp,2,We have had it for a month now. Opened it up and the headboard had a big gouge in it. Do not buy this.,damaged_in_shipping,no,no
+R5008,Lighting,table lamp,1,"Delivery was quicker than expected. Ordered during the holiday sale. Opened it up and the headboard had a big gouge in it. Calling this ""king size"" is generous, it barely covers a queen.",damaged_in_shipping,not_stated,no
+R5009,Rugs,area rug,4,Exactly the style we wanted for the living room.,none,not_stated,no
+R5010,Furniture,office chair,2,"Pretty average overall. The product page said machine washable but the tag says dry clean only. Support offered a partial refund, which helped. Would never order this again.",not_as_described,no,yes
+R5011,Furniture,bed frame,3,"Only three of the four legs were in the package. Thought I was getting velvet, it feels like cheap polyester. Wish I had bought something else.",missing_parts,no,no
+R5012,Rugs,runner rug,2,"The cat has already claimed it. The light started flickering after a few days. It showed up with a long scratch across the top, clearly from the trip here. The chat agent was helpful and set up a return. Really sturdy for the price. It is going back.",damaged_in_shipping,no,yes
+R5013,Lighting,ceiling fan,4,"Pretty average overall. It is much smaller than the listed dimensions suggest. Worth every penny, go for it.",not_as_described,yes,no
+R5014,Lighting,floor lamp,5,"Delivery was quicker than expected. I was worried it would arrive damaged, but it was packed really well.",damaged_in_shipping,not_stated,no
+R5015,Lighting,pendant light,2,Looks great in our guest room. Pretty average overall. Two months in and the chair sinks every time someone sits down. Customer service sent a replacement part within a week. We will see how it holds up.,quality_defect,not_stated,yes
+R5016,Bedding,comforter set,3,It does the job. Half the tabletop was chipped before we even took it out of the packaging. Do not buy this.,damaged_in_shipping,no,no
+R5017,Bedding,weighted blanket,4,We get compliments on it all the time. Bought this for our new apartment. We will see how it holds up.,none,not_stated,no
+R5019,Furniture,bookshelf,5,We had to drill our own holes to get the back panel on. My sister liked it so much she bought one too.,hard_to_assemble,not_stated,no
+R5020,Furniture,TV stand,5,Feels well made and solid. I would not hesitate to recommend it.,none,yes,no
+R5021,Furniture,sofa,4,My husband was skeptical but even he likes it. Time will tell.,none,not_stated,no
+R5023,Bedding,comforter set,5,The cat has already claimed it. I would recommend it to a friend.,none,yes,no
+R5024,Rugs,outdoor rug,1,Looks great in our home office. We have had it for a month now. Opened it up and the headboard had a big gouge in it. I would not recommend this.,damaged_in_shipping,yes,no
+R5025,Bedding,sheet set,4,"It does the job. What we got is gray, not the navy shown in the pictures. Really sturdy for the price.",not_as_described,not_stated,no
+R5027,Furniture,nightstand,5,Feels well made and solid. Time will tell.,none,not_stated,no
+R5028,Lighting,floor lamp,5,Honestly nicer than the one we saw in a showroom. Pretty average overall. Would definitely buy again.,none,yes,no
+R5029,Furniture,accent chair,3,Had to drive to the hardware store because two washers were never in there. My husband was skeptical but even he likes it. We will see how it holds up.,missing_parts,not_stated,no
+R5030,Furniture,nightstand,1,Looks great in our dining room. It does the job. After three weeks the fabric started pilling badly. Customer service sent a replacement part within a week. I would not recommend this.,quality_defect,yes,yes
+R5031,Lighting,floor lamp,5,Fits the space perfectly. Reviews said parts were missing but ours was complete. Still deciding whether to keep it.,missing_parts,not_stated,no
+R5033,Lighting,ceiling fan,4,Delivery was quicker than expected. We have had it for a month now. Only three of the four legs were in the package. Called the support line and they shipped new pieces. Looks great in our living room. I would not hesitate to recommend it.,missing_parts,yes,yes
+R5034,Lighting,floor lamp,5,Delivery was quicker than expected. Reviews said parts were missing but ours was complete. I would recommend it to a friend.,missing_parts,yes,no
+R5035,Rugs,runner rug,4,Took about a week to arrive. The product page said machine washable but the tag says dry clean only. Called the support line and they shipped new pieces. Highly recommend.,not_as_described,yes,yes
+R5036,Furniture,sofa,1,"The cat has already claimed it. Looks like the carrier dropped it, the corner is split. The chat agent was helpful and set up a return. Would never order this again.",none,no,yes
+R5037,Furniture,accent chair,5,"Looks great in our living room. Not a single scratch on it. Worth every penny, go for it.",damaged_in_shipping,yes,no
+R5038,Bedding,sheet set,5,Fits the space perfectly. Would definitely buy again.,none,yes,no
+R5039,Lighting,floor lamp,1,Took my whole Saturday and a lot of swearing to get this thing standing. Honestly nicer than the one we saw in a showroom. I would not recommend this.,none,yes,no
+R5041,Lighting,floor lamp,3,Took about a week to arrive. The listing says solid wood but it is clearly particle board. Wish I had bought something else.,not_as_described,no,no
+R5042,Furniture,bookshelf,5,The color matches the photos. No wobble at all once it was built. I would recommend it to a friend.,quality_defect,yes,no
+R5043,Furniture,bed frame,3,"Exactly the style we wanted for the bedroom. Calling this ""king size"" is generous, it barely covers a queen. You really need two people and a lot of patience to build this. Honestly nicer than the one we saw in a showroom. We will see how it holds up.",hard_to_assemble,not_stated,no
+R5044,Lighting,pendant light,2,The light started flickering after a few days. The chat agent was helpful and set up a return. The color matches the photos.,quality_defect,not_stated,yes
+R5045,Lighting,ceiling fan,5,Looks great in our patio. Took about a week to arrive. Time will tell.,none,not_stated,no
+R5048,Lighting,table lamp,4,Fits the space perfectly. Already ordered a second one for the guest room.,none,yes,no
+R5049,Furniture,sofa,2,"Exactly the style we wanted for the patio. We have had it for a month now. The rug sheds constantly, our vacuum is full every day. Support offered a partial refund, which helped. Do not buy this.",quality_defect,no,yes
+R5050,Furniture,bed frame,2,"I was worried it would arrive damaged, but it was packed really well. The drawer runners broke the second week. Really sturdy for the price. It is going back.",damaged_in_shipping,no,no
+R5051,Bedding,comforter set,4,Bought this for our new apartment. The finish is already peeling off the top. The color matches the photos. Would definitely buy again.,quality_defect,yes,no
+R5052,Bedding,weighted blanket,1,"Delivery was quicker than expected. We have had it for a month now. The delivery guys clearly did not care, there is a chunk taken out of the side. What we got is gray, not the navy shown in the pictures. Feels well made and solid. Time will tell.",not_as_described,not_stated,no
+R5054,Furniture,nightstand,5,Looks great in our dining room.,none,not_stated,no
+R5055,Bedding,sheet set,5,Feels well made and solid. Bought this for our new apartment. Already ordered a second one for the guest room.,none,yes,no
+R5056,Furniture,nightstand,1,"Looks great in our dining room. Bought this for our new apartment. Looks like the carrier dropped it, the corner is split. Still deciding whether to keep it.",none,not_stated,no
+R5057,Furniture,bookshelf,3,You really need two people and a lot of patience to build this. We contacted customer service and are still waiting to hear back. Save your money and look elsewhere.,hard_to_assemble,no,yes
+R5058,Bedding,comforter set,5,My husband was skeptical but even he likes it. Already ordered a second one for the guest room.,none,yes,no
+R5059,Furniture,sofa,2,It does the job. It wobbles no matter how much we tighten it. Called the support line and they shipped new pieces. Wish I had bought something else.,quality_defect,no,yes
+R5060,Lighting,ceiling fan,5,"Feels well made and solid. It does the job. We put it together in about 20 minutes, the instructions were clear. Already ordered a second one for the guest room.",none,yes,no
+R5061,Lighting,pendant light,5,Feels well made and solid. Color is exactly as described in the listing. Already ordered a second one for the guest room.,none,yes,no
+R5062,Furniture,TV stand,1,Feels well made and solid. Half the tabletop was chipped before we even took it out of the packaging. Customer service sent a replacement part within a week.,damaged_in_shipping,not_stated,yes
+R5063,Lighting,floor lamp,2,The finish is already peeling off the top. Customer service sent a replacement part within a week. We will see how it holds up.,quality_defect,not_stated,yes
+R5064,Furniture,nightstand,2,Half the tabletop was chipped before we even took it out of the packaging. We contacted customer service and are still waiting to hear back. Time will tell.,damaged_in_shipping,not_stated,yes
+R5066,Furniture,bookshelf,4,We get compliments on it all the time. Reviews said parts were missing but ours was complete. Still deciding whether to keep it.,missing_parts,not_stated,no
+R5067,Furniture,dining table,3,"Bought this for our new apartment. No wobble at all once it was built. Thought I was getting velvet, it feels like cheap polyester. The cat has already claimed it. It is going back.",quality_defect,no,no
+R5068,Bedding,sheet set,2,"It does the job. The rug sheds constantly, our vacuum is full every day. It is going back.",quality_defect,no,no
+R5069,Bedding,sheet set,1,Feels well made and solid. The listing says solid wood but it is clearly particle board. Really sturdy for the price. It is going back.,not_as_described,no,no
+R5070,Rugs,area rug,4,Looks great in our guest room. One of the legs was cracked when we opened the box. Customer service sent a replacement part within a week. Already ordered a second one for the guest room.,damaged_in_shipping,yes,yes
+R5072,Bedding,weighted blanket,2,"Bought this for our new apartment. The rug sheds constantly, our vacuum is full every day.",quality_defect,not_stated,no
+R5073,Lighting,table lamp,3,Two months in and the chair sinks every time someone sits down. Still deciding whether to keep it.,quality_defect,not_stated,no
+R5074,Rugs,area rug,1,It does the job. The finish is already peeling off the top. Half the tabletop was chipped before we even took it out of the packaging. We contacted customer service and are still waiting to hear back.,damaged_in_shipping,not_stated,yes
+R5076,Rugs,runner rug,3,"Thought I was getting velvet, it feels like cheap polyester. Called the support line and they shipped new pieces. It is going back.",not_as_described,no,yes
+R5077,Furniture,bed frame,4,Looks great in our dining room. Pretty average overall. Nothing was missing from the box. Save your money and look elsewhere.,missing_parts,no,no
+R5078,Rugs,runner rug,1,"Honestly nicer than the one we saw in a showroom. I was worried it would arrive damaged, but it was packed really well. Calling this ""king size"" is generous, it barely covers a queen.",damaged_in_shipping,not_stated,no
+R5079,Bedding,comforter set,3,Really sturdy for the price. Not a single scratch on it.,damaged_in_shipping,not_stated,no
+R5080,Lighting,table lamp,1,"Honestly nicer than the one we saw in a showroom. The ""walnut"" finish is more of an orange color in person. The finish is already peeling off the top. We are returning it.",quality_defect,not_stated,yes
+R5081,Bedding,comforter set,1,Feels well made and solid. The drawer runners broke the second week. Time will tell.,quality_defect,not_stated,no
+R5082,Furniture,sofa,5,We get compliments on it all the time. I would not hesitate to recommend it.,none,yes,no
+R5083,Bedding,weighted blanket,3,The cat has already claimed it.,none,not_stated,no
+R5084,Furniture,dining table,3,"Bought this for our new apartment. Reviews said parts were missing but ours was complete. The delivery guys clearly did not care, there is a chunk taken out of the side. The chat agent was helpful and set up a return. Save your money and look elsewhere.",missing_parts,no,yes
+R5085,Furniture,office chair,3,"The color matches the photos. Ordered during the holiday sale. No wobble at all once it was built. The ""walnut"" finish is more of an orange color in person. It is going back.",quality_defect,no,no
+R5086,Furniture,office chair,2,We have had it for a month now. The listing says solid wood but it is clearly particle board. My husband was skeptical but even he likes it. We will see how it holds up.,not_as_described,not_stated,no
+R5087,Furniture,nightstand,5,"Fits the space perfectly. Bought this for our new apartment. Worth every penny, go for it.",none,yes,no
+R5088,Bedding,sheet set,2,"We put it together in about 20 minutes, the instructions were clear. Two months in and the chair sinks every time someone sits down. Honestly nicer than the one we saw in a showroom. Would never order this again.",quality_defect,no,no
+R5089,Furniture,bed frame,3,We had to drill our own holes to get the back panel on.,hard_to_assemble,not_stated,no
+R5090,Furniture,office chair,3,"Calling this ""king size"" is generous, it barely covers a queen. My sister liked it so much she bought one too.",not_as_described,not_stated,no
+R5091,Bedding,weighted blanket,1,"Took about a week to arrive. Assembly was easier than expected. Calling this ""king size"" is generous, it barely covers a queen. We contacted customer service and are still waiting to hear back. Honestly nicer than the one we saw in a showroom. Would never order this again.",not_as_described,no,yes
+R5092,Lighting,table lamp,4,Looks great in our home office. After three weeks the fabric started pilling badly. Opened it up and the headboard had a big gouge in it.,damaged_in_shipping,not_stated,no
+R5093,Furniture,nightstand,5,Honestly nicer than the one we saw in a showroom. Would definitely buy again.,none,yes,no
+R5094,Rugs,runner rug,2,"The color matches the photos. It does the job. The ""walnut"" finish is more of an orange color in person. Save your money and look elsewhere.",none,no,no
+R5095,Furniture,nightstand,3,Pretty average overall. The box was short two of the bolts we needed. Time will tell.,none,not_stated,no
+R5096,Bedding,weighted blanket,2,Half the tabletop was chipped before we even took it out of the packaging. Time will tell.,damaged_in_shipping,not_stated,no
+R5097,Lighting,ceiling fan,2,"What we got is gray, not the navy shown in the pictures. The chat agent was helpful and set up a return. My husband was skeptical but even he likes it. We are returning it.",not_as_described,not_stated,yes
+R5098,Rugs,area rug,3,Half the tabletop was chipped before we even took it out of the packaging. Time will tell.,damaged_in_shipping,not_stated,no
+R5099,Furniture,dining table,2,"Calling this ""king size"" is generous, it barely covers a queen. Save your money and look elsewhere.",not_as_described,no,no
+R5100,Furniture,TV stand,1,The cat has already claimed it. The box was crushed on one corner and the frame underneath was dented.,damaged_in_shipping,not_stated,no
+R5101,Furniture,nightstand,2,Had to drive to the hardware store because two washers were never in there.,missing_parts,not_stated,no
+R5102,Furniture,office chair,2,Took about a week to arrive. Took my whole Saturday and a lot of swearing to get this thing standing. It is going back.,none,no,no
+R5103,Lighting,ceiling fan,3,The box was short two of the bolts we needed. Save your money and look elsewhere.,none,no,no
+R5104,Rugs,runner rug,1,The drawer runners broke the second week. Honestly nicer than the one we saw in a showroom. Wish I had bought something else.,quality_defect,no,no
+R5106,Bedding,sheet set,3,The listing says solid wood but it is clearly particle board. Would never order this again.,not_as_described,no,no
+R5107,Furniture,dining table,5,Fits the space perfectly. Not a single scratch on it. Already ordered a second one for the guest room.,damaged_in_shipping,yes,no
+R5109,Lighting,floor lamp,1,Honestly nicer than the one we saw in a showroom. Had to drive to the hardware store because two washers were never in there. Do not buy this.,missing_parts,no,no
+R5110,Furniture,bed frame,4,Honestly nicer than the one we saw in a showroom. Color is exactly as described in the listing. Still deciding whether to keep it.,none,not_stated,no
+R5112,Furniture,sofa,5,My husband was skeptical but even he likes it. Took about a week to arrive. Not a single scratch on it. Already ordered a second one for the guest room.,damaged_in_shipping,yes,no
+R5113,Furniture,dining table,1,"Bought this for our new apartment. Thought I was getting velvet, it feels like cheap polyester. The cat has already claimed it. I would not recommend this.",not_as_described,yes,no
+R5114,Lighting,ceiling fan,3,"We get compliments on it all the time. Looks like the carrier dropped it, the corner is split. The chat agent was helpful and set up a return. We will see how it holds up.",none,not_stated,yes
+R5115,Furniture,TV stand,1,Exactly the style we wanted for the home office. It is much smaller than the listed dimensions suggest. Save your money and look elsewhere.,not_as_described,no,no
+R5116,Lighting,ceiling fan,3,Looks great in our dining room. Ordered during the holiday sale. We will see how it holds up.,none,not_stated,no
+R5117,Rugs,area rug,1,"Took about a week to arrive. Thought I was getting velvet, it feels like cheap polyester. The seam on the cushion came apart within a month. We will see how it holds up.",not_as_described,not_stated,no
+R5118,Lighting,ceiling fan,3,Took about a week to arrive. The box was crushed on one corner and the frame underneath was dented. Highly recommend.,damaged_in_shipping,yes,no
+R5119,Furniture,office chair,5,The cat has already claimed it. I would not hesitate to recommend it.,none,yes,no
+R5120,Lighting,pendant light,2,Pretty average overall. The listing says solid wood but it is clearly particle board. Fits the space perfectly. We will see how it holds up.,not_as_described,not_stated,no
+R5122,Furniture,accent chair,1,Ordered during the holiday sale. The box was crushed on one corner and the frame underneath was dented. Still deciding whether to keep it.,damaged_in_shipping,not_stated,no
+R5123,Bedding,sheet set,3,"Exactly the style we wanted for the patio. What we got is gray, not the navy shown in the pictures. Cushions went flat almost immediately. We contacted customer service and are still waiting to hear back. Honestly nicer than the one we saw in a showroom. Do not buy this.",not_as_described,no,yes
+R5124,Furniture,nightstand,2,It does the job. You really need two people and a lot of patience to build this. Would never order this again.,hard_to_assemble,no,no
+R5125,Bedding,comforter set,3,Looks great in our patio. After three weeks the fabric started pilling badly. I would not recommend this.,quality_defect,yes,no
+R5126,Bedding,comforter set,5,Looks great in our guest room.,none,not_stated,no
+R5127,Rugs,area rug,4,The cat has already claimed it. It does the job. Assembly was easier than expected. Time will tell.,none,not_stated,no
+R5128,Furniture,office chair,5,We had to drill our own holes to get the back panel on. The chat agent was helpful and set up a return. The cat has already claimed it. Already ordered a second one for the guest room.,hard_to_assemble,yes,yes
+R5130,Furniture,TV stand,5,Exactly the style we wanted for the dining room. Would definitely buy again.,none,yes,no
+R5131,Furniture,bookshelf,5,My husband was skeptical but even he likes it.,none,not_stated,no
+R5132,Furniture,office chair,3,Fits the space perfectly. It does the job. It wobbles no matter how much we tighten it. Looks great in our home office. My sister liked it so much she bought one too.,quality_defect,not_stated,no
+R5133,Rugs,area rug,3,Exactly the style we wanted for the patio. Bought this for our new apartment. The box was crushed on one corner and the frame underneath was dented. Called the support line and they shipped new pieces.,damaged_in_shipping,not_stated,yes
+R5134,Bedding,weighted blanket,1,The cat has already claimed it. Opened it up and the headboard had a big gouge in it. The chat agent was helpful and set up a return. Time will tell.,damaged_in_shipping,not_stated,yes
+R5135,Furniture,office chair,2,Bought this for our new apartment. Putting it together took us four hours and the instructions were only pictures. We get compliments on it all the time. Still deciding whether to keep it.,hard_to_assemble,not_stated,no
+R5136,Bedding,comforter set,5,"The color matches the photos. Color is exactly as described in the listing. Worth every penny, go for it.",none,yes,no
+R5137,Furniture,accent chair,4,Really sturdy for the price. We have had it for a month now. Highly recommend.,none,yes,no
+R5138,Bedding,comforter set,4,The color matches the photos. No wobble at all once it was built. Would definitely buy again.,quality_defect,yes,no
+R5140,Furniture,bed frame,2,The listing says solid wood but it is clearly particle board. We contacted customer service and are still waiting to hear back.,not_as_described,not_stated,yes
+R5141,Lighting,ceiling fan,5,Honestly nicer than the one we saw in a showroom. We will see how it holds up.,none,not_stated,no
+R5142,Rugs,runner rug,3,Really sturdy for the price. It does the job. No wobble at all once it was built.,quality_defect,not_stated,no
+R5143,Furniture,bookshelf,3,Looks great in our living room. I would not hesitate to recommend it.,none,yes,no
+R5145,Furniture,TV stand,4,"My husband was skeptical but even he likes it. Took about a week to arrive. Assembly was easier than expected. Worth every penny, go for it.",none,yes,no
+R5146,Furniture,office chair,2,Took about a week to arrive. Opened it up and the headboard had a big gouge in it. We contacted customer service and are still waiting to hear back. Delivery was quicker than expected. Wish I had bought something else.,damaged_in_shipping,no,yes
+R5147,Furniture,office chair,3,We have had it for a month now. The product page said machine washable but the tag says dry clean only. Customer service sent a replacement part within a week.,not_as_described,not_stated,yes
+R5148,Bedding,weighted blanket,5,Exactly the style we wanted for the home office. Highly recommend.,none,yes,no
+R5149,Lighting,pendant light,2,Height is about four inches lower than what the specs claim. Called the support line and they shipped new pieces. The cat has already claimed it. Save your money and look elsewhere.,none,no,yes
+R5151,Furniture,bookshelf,4,The color matches the photos.,none,not_stated,no
+R5153,Furniture,accent chair,1,"Looks great in our guest room. What we got is gray, not the navy shown in the pictures.",not_as_described,not_stated,no
+R5154,Furniture,nightstand,5,"Feels well made and solid. I was worried it would arrive damaged, but it was packed really well. I would recommend it to a friend.",damaged_in_shipping,yes,no
+R5155,Bedding,comforter set,2,"We have had it for a month now. Not a single scratch on it. Calling this ""king size"" is generous, it barely covers a queen.",damaged_in_shipping,not_stated,no
+R5156,Furniture,office chair,3,"Looks like the carrier dropped it, the corner is split. The rug sheds constantly, our vacuum is full every day. Save your money and look elsewhere.",quality_defect,no,no
+R5158,Furniture,TV stand,4,"Instructions show six shelves, we received five. We contacted customer service and are still waiting to hear back. Already ordered a second one for the guest room.",none,yes,yes
+R5159,Bedding,comforter set,5,We get compliments on it all the time. Would definitely buy again.,none,yes,no
+R5160,Furniture,bookshelf,1,Honestly nicer than the one we saw in a showroom. No wobble at all once it was built. We could not finish because a support bracket was not included. Time will tell.,quality_defect,not_stated,yes
+R5161,Furniture,TV stand,4,"The color matches the photos. Color is exactly as described in the listing. Worth every penny, go for it.",none,yes,no
+R5162,Lighting,table lamp,4,"We put it together in about 20 minutes, the instructions were clear. The light started flickering after a few days. Feels well made and solid.",quality_defect,not_stated,no
+R5164,Rugs,outdoor rug,3,"It showed up with a long scratch across the top, clearly from the trip here. It is going back.",damaged_in_shipping,no,no
+R5165,Furniture,sofa,1,The product page said machine washable but the tag says dry clean only. Cushions went flat almost immediately. Customer service sent a replacement part within a week.,not_as_described,not_stated,yes
+R5166,Furniture,TV stand,4,Fits the space perfectly. Color is exactly as described in the listing. My sister liked it so much she bought one too.,none,not_stated,no
+R5168,Bedding,weighted blanket,4,The product page said machine washable but the tag says dry clean only. Would definitely buy again.,not_as_described,yes,no
+R5169,Furniture,dining table,3,Delivery was quicker than expected. Reviews said parts were missing but ours was complete.,missing_parts,not_stated,no
+R5170,Bedding,sheet set,3,The color matches the photos. Pretty average overall. Not a single scratch on it. I would recommend it to a friend.,damaged_in_shipping,yes,no
+R5172,Rugs,outdoor rug,3,One of the legs was cracked when we opened the box. Called the support line and they shipped new pieces. Save your money and look elsewhere.,damaged_in_shipping,no,yes
+R5173,Bedding,sheet set,2,My husband was skeptical but even he likes it. Bought this for our new apartment. It is much smaller than the listed dimensions suggest. Called the support line and they shipped new pieces. Wish I had bought something else.,not_as_described,no,yes
+R5174,Rugs,runner rug,5,"We have had it for a month now. Assembly was easier than expected. The box was crushed on one corner and the frame underneath was dented. Worth every penny, go for it.",damaged_in_shipping,yes,no
+R5176,Lighting,ceiling fan,2,The cat has already claimed it. It does the job. Only three of the four legs were in the package. You really need two people and a lot of patience to build this. We contacted customer service and are still waiting to hear back. The color matches the photos. We will see how it holds up.,missing_parts,not_stated,yes
+R5177,Rugs,area rug,4,We get compliments on it all the time. Nothing was missing from the box. We will see how it holds up.,missing_parts,not_stated,no
+R5178,Furniture,office chair,1,We get compliments on it all the time. It wobbles no matter how much we tighten it. We contacted customer service and are still waiting to hear back.,quality_defect,not_stated,yes
+R5179,Rugs,runner rug,2,"Looks great in our patio. The ""walnut"" finish is more of an orange color in person. Called the support line and they shipped new pieces. Time will tell.",none,not_stated,yes
+R5180,Furniture,TV stand,1,Ordered during the holiday sale. Had to drive to the hardware store because two washers were never in there. Customer service sent a replacement part within a week. Wish I had bought something else.,missing_parts,no,yes
+R5181,Furniture,bed frame,3,"The delivery guys clearly did not care, there is a chunk taken out of the side.",none,not_stated,no
+R5182,Furniture,TV stand,1,"The rug sheds constantly, our vacuum is full every day. Called the support line and they shipped new pieces. It is going back.",quality_defect,no,yes
+R5183,Lighting,ceiling fan,3,Fits the space perfectly. The glass shade arrived in pieces. The cat has already claimed it.,none,not_stated,no
+R5184,Furniture,TV stand,1,"Looks like the carrier dropped it, the corner is split. Delivery was quicker than expected. Do not buy this.",none,no,no
+R5185,Rugs,runner rug,2,"Exactly the style we wanted for the bedroom. Ordered during the holiday sale. The ""walnut"" finish is more of an orange color in person. It showed up with a long scratch across the top, clearly from the trip here. Would never order this again.",damaged_in_shipping,no,no
+R5186,Lighting,pendant light,3,Delivery was quicker than expected. It is much smaller than the listed dimensions suggest.,not_as_described,not_stated,no
+R5187,Furniture,nightstand,3,"My husband was skeptical but even he likes it. Thought I was getting velvet, it feels like cheap polyester.",not_as_described,not_stated,no
+R5188,Furniture,office chair,4,"It does the job. The pre-drilled holes did not line up, so assembly was a nightmare. The chat agent was helpful and set up a return. Do not buy this.",hard_to_assemble,no,yes
+R5189,Furniture,bookshelf,1,Delivery was quicker than expected. The box was crushed on one corner and the frame underneath was dented. Really sturdy for the price. It is going back.,damaged_in_shipping,no,no
+R5190,Furniture,bookshelf,4,Really sturdy for the price. Ordered during the holiday sale.,none,not_stated,no
+R5191,Lighting,floor lamp,4,The cat has already claimed it. Took about a week to arrive. Not a single scratch on it. I would not hesitate to recommend it.,damaged_in_shipping,yes,no
+R5192,Furniture,sofa,4,Feels well made and solid. It does the job.,none,not_stated,no
+R5193,Furniture,bookshelf,5,Pretty average overall. The glass shade arrived in pieces. My sister liked it so much she bought one too.,none,not_stated,no
+R5194,Rugs,runner rug,3,The color matches the photos. No wobble at all once it was built. Opened it up and the headboard had a big gouge in it. The chat agent was helpful and set up a return. Still deciding whether to keep it.,damaged_in_shipping,not_stated,yes
+R5195,Furniture,bookshelf,3,"Delivery was quicker than expected. The rug sheds constantly, our vacuum is full every day. The chat agent was helpful and set up a return. I would not recommend this.",quality_defect,yes,yes
+R5196,Furniture,bookshelf,3,Really sturdy for the price. Highly recommend.,none,yes,no
+R5197,Lighting,ceiling fan,2,The cat has already claimed it. You really need two people and a lot of patience to build this. We will see how it holds up.,hard_to_assemble,not_stated,no
+R5198,Lighting,pendant light,3,Height is about four inches lower than what the specs claim. It is going back.,none,no,no
+R5199,Lighting,pendant light,3,Took about a week to arrive. One of the legs was cracked when we opened the box. We will see how it holds up.,damaged_in_shipping,not_stated,no
+R5200,Lighting,pendant light,5,Really sturdy for the price. Pretty average overall. I would not hesitate to recommend it.,none,yes,no
+R5201,Furniture,bookshelf,1,"The cat has already claimed it. I was worried it would arrive damaged, but it was packed really well. Putting it together took us four hours and the instructions were only pictures. Do not buy this.",damaged_in_shipping,no,no
+R5202,Furniture,accent chair,2,Fits the space perfectly. It does the job. The box was crushed on one corner and the frame underneath was dented. Wish I had bought something else.,damaged_in_shipping,no,no
+R5203,Lighting,pendant light,4,Feels well made and solid. Not a single scratch on it. Time will tell.,damaged_in_shipping,not_stated,no
+R5204,Furniture,sofa,1,"Looks like the carrier dropped it, the corner is split. Customer service sent a replacement part within a week.",none,not_stated,yes
+R5205,Rugs,runner rug,5,Fits the space perfectly. Ordered during the holiday sale. Reviews said parts were missing but ours was complete. Time will tell.,missing_parts,not_stated,no
+R5207,Furniture,sofa,4,Exactly the style we wanted for the home office. Took about a week to arrive. Highly recommend.,none,yes,no
+R5208,Furniture,nightstand,4,We get compliments on it all the time.,none,not_stated,no
+R5209,Bedding,comforter set,4,We get compliments on it all the time. Highly recommend.,none,yes,no
+R5210,Lighting,table lamp,1,"Fits the space perfectly. The ""walnut"" finish is more of an orange color in person. Feels well made and solid. Still deciding whether to keep it.",none,not_stated,no
+R5211,Lighting,ceiling fan,4,"It does the job. Instructions show six shelves, we received five. We contacted customer service and are still waiting to hear back. Worth every penny, go for it.",none,yes,yes
+R5212,Furniture,bed frame,3,"Fits the space perfectly. I was worried it would arrive damaged, but it was packed really well. The light started flickering after a few days. My sister liked it so much she bought one too.",damaged_in_shipping,not_stated,no
+R5213,Furniture,nightstand,1,"We have had it for a month now. I was worried it would arrive damaged, but it was packed really well. The pre-drilled holes did not line up, so assembly was a nightmare. Wish I had bought something else.",damaged_in_shipping,no,no
+R5214,Furniture,TV stand,4,The color matches the photos. Reviews said parts were missing but ours was complete.,missing_parts,not_stated,no
+R5215,Furniture,nightstand,4,We get compliments on it all the time. Ordered during the holiday sale. Time will tell.,none,not_stated,no
+R5216,Bedding,weighted blanket,1,"Looks great in our guest room. Assembly was easier than expected. It showed up with a long scratch across the top, clearly from the trip here. Called the support line and they shipped new pieces. Delivery was quicker than expected.",damaged_in_shipping,not_stated,yes
+R5217,Bedding,weighted blanket,5,My husband was skeptical but even he likes it. Ordered during the holiday sale. Time will tell.,none,not_stated,no
+R5218,Furniture,TV stand,5,Fits the space perfectly. It does the job. We will see how it holds up.,none,not_stated,no
+R5219,Bedding,comforter set,1,Two months in and the chair sinks every time someone sits down.,quality_defect,not_stated,no
+R5220,Bedding,comforter set,4,The color matches the photos. Pretty average overall. Already ordered a second one for the guest room.,none,yes,no
+R5221,Furniture,sofa,5,Feels well made and solid. Time will tell.,none,not_stated,no
+R5223,Furniture,bookshelf,4,"Took about a week to arrive. Color is exactly as described in the listing. Putting it together took us four hours and the instructions were only pictures. Support offered a partial refund, which helped. Already ordered a second one for the guest room.",hard_to_assemble,yes,yes
+R5224,Furniture,sofa,1,It is much smaller than the listed dimensions suggest. Still deciding whether to keep it.,not_as_described,not_stated,no
+R5225,Furniture,dining table,4,Fits the space perfectly. Time will tell.,none,not_stated,no
+R5226,Bedding,comforter set,5,Exactly the style we wanted for the dining room. No wobble at all once it was built. Still deciding whether to keep it.,quality_defect,not_stated,no
+R5227,Furniture,dining table,5,"Feels well made and solid. We put it together in about 20 minutes, the instructions were clear.",none,not_stated,no
+R5228,Rugs,outdoor rug,4,Bought this for our new apartment. The seam on the cushion came apart within a month. Do not buy this.,none,no,no
+R5229,Bedding,comforter set,5,The cat has already claimed it. We will see how it holds up.,none,not_stated,no
+R5230,Furniture,sofa,5,Honestly nicer than the one we saw in a showroom. Nothing was missing from the box. Would definitely buy again.,missing_parts,yes,no
+R5231,Furniture,sofa,5,Looks great in our guest room. Nothing was missing from the box. Already ordered a second one for the guest room.,missing_parts,yes,no
+R5233,Lighting,ceiling fan,5,The color matches the photos. Took about a week to arrive. Assembly was easier than expected. I would not hesitate to recommend it.,none,yes,no
+R5234,Furniture,TV stand,5,We get compliments on it all the time. Pretty average overall.,none,not_stated,no
+R5235,Bedding,comforter set,5,We get compliments on it all the time. Already ordered a second one for the guest room.,none,yes,no
+R5236,Lighting,ceiling fan,3,We have had it for a month now. Opened it up and the headboard had a big gouge in it.,damaged_in_shipping,not_stated,no
+R5238,Furniture,office chair,2,Honestly nicer than the one we saw in a showroom. We have had it for a month now. Took my whole Saturday and a lot of swearing to get this thing standing. My husband was skeptical but even he likes it.,none,not_stated,no
+R5240,Bedding,comforter set,3,"Ordered during the holiday sale. Cushions went flat almost immediately. It showed up with a long scratch across the top, clearly from the trip here. Feels well made and solid.",damaged_in_shipping,not_stated,no
+R5241,Furniture,bookshelf,1,We could not finish because a support bracket was not included. The color matches the photos. Wish I had bought something else.,none,no,yes
+R5242,Lighting,pendant light,3,"It does the job. No wobble at all once it was built. What we got is gray, not the navy shown in the pictures. Still deciding whether to keep it.",quality_defect,not_stated,no
+R5243,Rugs,runner rug,5,Fits the space perfectly.,none,not_stated,no
+R5245,Furniture,TV stand,5,The color matches the photos. Ordered during the holiday sale. Color is exactly as described in the listing. Would never order this again.,none,no,no
+R5246,Furniture,TV stand,5,Honestly nicer than the one we saw in a showroom. No wobble at all once it was built.,quality_defect,not_stated,no
+R5247,Furniture,nightstand,5,Honestly nicer than the one we saw in a showroom. Already ordered a second one for the guest room.,none,yes,no
+R5249,Bedding,sheet set,3,"The color matches the photos. We put it together in about 20 minutes, the instructions were clear. It is going back.",none,no,no
+R5251,Furniture,nightstand,3,Step 7 of the instructions makes no sense. Wish I had bought something else.,none,no,no
+R5253,Lighting,ceiling fan,5,Fits the space perfectly.,none,not_stated,no
+R5255,Furniture,sofa,1,"Not a single scratch on it. The rug sheds constantly, our vacuum is full every day. We contacted customer service and are still waiting to hear back. Do not buy this.",damaged_in_shipping,no,yes
+R5256,Rugs,outdoor rug,5,The color matches the photos. Assembly was easier than expected. Save your money and look elsewhere.,none,no,no
+R5257,Bedding,sheet set,4,Took about a week to arrive. The drawer runners broke the second week. We get compliments on it all the time. Highly recommend.,quality_defect,yes,no
+R5258,Lighting,ceiling fan,2,Honestly nicer than the one we saw in a showroom. Ordered during the holiday sale. There was no hardware bag at all. Customer service sent a replacement part within a week. It is going back.,none,no,yes
+R5259,Rugs,outdoor rug,5,Honestly nicer than the one we saw in a showroom. Assembly was easier than expected. Highly recommend.,none,yes,no
+R5261,Rugs,area rug,2,We have had it for a month now. The product page said machine washable but the tag says dry clean only. It is going back.,not_as_described,no,no
+R5262,Lighting,ceiling fan,3,The cat has already claimed it. Would definitely buy again.,none,yes,no
+R5263,Furniture,sofa,1,Exactly the style we wanted for the bedroom. The glass shade arrived in pieces. The finish is already peeling off the top. We contacted customer service and are still waiting to hear back. I would not recommend this.,quality_defect,yes,yes
+R5264,Furniture,bookshelf,4,My husband was skeptical but even he likes it. Would definitely buy again.,none,yes,no
+R5265,Furniture,bookshelf,1,"Delivery was quicker than expected. We have had it for a month now. We put it together in about 20 minutes, the instructions were clear. It wobbles no matter how much we tighten it.",quality_defect,not_stated,no
+R5266,Furniture,nightstand,5,We get compliments on it all the time. We have had it for a month now. Already ordered a second one for the guest room.,none,yes,no
+R5267,Furniture,accent chair,5,"Fits the space perfectly. Pretty average overall. Worth every penny, go for it.",none,yes,no
+R5268,Bedding,comforter set,3,"We get compliments on it all the time. Pretty average overall. Reviews said parts were missing but ours was complete. The rug sheds constantly, our vacuum is full every day.",missing_parts,not_stated,no
+R5270,Furniture,dining table,1,The listing says solid wood but it is clearly particle board.,not_as_described,not_stated,no
+R5271,Lighting,table lamp,2,It is much smaller than the listed dimensions suggest. Time will tell.,not_as_described,not_stated,no
+R5272,Furniture,office chair,5,"We get compliments on it all the time. Worth every penny, go for it.",none,yes,no
+R5274,Lighting,floor lamp,4,Honestly nicer than the one we saw in a showroom. Bought this for our new apartment. Still deciding whether to keep it.,none,not_stated,no
+R5275,Rugs,area rug,1,"Honestly nicer than the one we saw in a showroom. It does the job. The rug sheds constantly, our vacuum is full every day. Would never order this again.",quality_defect,no,no
+R5276,Rugs,area rug,5,The cat has already claimed it. Took about a week to arrive. Time will tell.,none,not_stated,no
+R5277,Lighting,ceiling fan,3,Exactly the style we wanted for the patio. It does the job. I would recommend it to a friend.,none,yes,no
+R5278,Lighting,table lamp,5,Exactly the style we wanted for the home office. Would definitely buy again.,none,yes,no
+R5280,Furniture,office chair,4,"Delivery was quicker than expected. We have had it for a month now. The delivery guys clearly did not care, there is a chunk taken out of the side. The chat agent was helpful and set up a return. Delivery was quicker than expected. My sister liked it so much she bought one too.",none,not_stated,yes
+R5281,Lighting,ceiling fan,3,The light started flickering after a few days.,quality_defect,not_stated,no
+R5282,Furniture,accent chair,3,Feels well made and solid. There was no hardware bag at all. I would recommend it to a friend.,none,yes,no
+R5285,Furniture,office chair,4,The cat has already claimed it. Highly recommend.,none,yes,no
+R5286,Furniture,dining table,4,Looks great in our bedroom. Pretty average overall. Still deciding whether to keep it.,none,not_stated,no
+R5287,Furniture,accent chair,1,We get compliments on it all the time. Had to drive to the hardware store because two washers were never in there. I would not recommend this.,missing_parts,yes,no
+R5288,Lighting,ceiling fan,1,The light started flickering after a few days. Feels well made and solid. Wish I had bought something else.,quality_defect,no,no
+R5289,Furniture,accent chair,2,"Bought this for our new apartment. We put it together in about 20 minutes, the instructions were clear. It wobbles no matter how much we tighten it. Time will tell.",quality_defect,not_stated,no
+R5290,Furniture,sofa,5,"Fits the space perfectly. We put it together in about 20 minutes, the instructions were clear. Worth every penny, go for it.",none,yes,no
+R5292,Rugs,outdoor rug,5,"The color matches the photos. We put it together in about 20 minutes, the instructions were clear.",none,not_stated,no
+R5293,Rugs,outdoor rug,2,"Took about a week to arrive. The ""walnut"" finish is more of an orange color in person. Save your money and look elsewhere.",none,no,no
+R5294,Furniture,accent chair,1,"After three weeks the fabric started pilling badly. Putting it together took us four hours and the instructions were only pictures. Support offered a partial refund, which helped. Save your money and look elsewhere.",hard_to_assemble,no,yes
+R5295,Furniture,office chair,2,"Calling this ""king size"" is generous, it barely covers a queen. The chat agent was helpful and set up a return.",not_as_described,not_stated,yes
+R5296,Furniture,nightstand,2,"The drawer runners broke the second week. Support offered a partial refund, which helped. We will see how it holds up.",quality_defect,not_stated,yes
+R5297,Bedding,weighted blanket,5,Really sturdy for the price. Not a single scratch on it. We will see how it holds up.,damaged_in_shipping,not_stated,no
+R5298,Lighting,pendant light,5,Feels well made and solid. Wish I had bought something else.,none,no,no
+R5300,Furniture,nightstand,5,My husband was skeptical but even he likes it.,none,not_stated,no
+R5302,Furniture,TV stand,4,Took about a week to arrive. No wobble at all once it was built. The product page said machine washable but the tag says dry clean only. My sister liked it so much she bought one too.,quality_defect,not_stated,no
+R5303,Lighting,floor lamp,5,The cat has already claimed it. Save your money and look elsewhere.,none,no,no
+R5305,Lighting,floor lamp,5,The cat has already claimed it. It does the job. I would not hesitate to recommend it.,none,yes,no
+R5306,Furniture,sofa,4,The color matches the photos. Pretty average overall. No wobble at all once it was built. Still deciding whether to keep it.,quality_defect,not_stated,no
+R5307,Rugs,runner rug,2,"Delivery was quicker than expected. Ordered during the holiday sale. Thought I was getting velvet, it feels like cheap polyester. Customer service sent a replacement part within a week. Still deciding whether to keep it.",not_as_described,not_stated,yes
+R5308,Rugs,runner rug,1,Half the tabletop was chipped before we even took it out of the packaging. We get compliments on it all the time.,damaged_in_shipping,not_stated,no
+R5309,Lighting,pendant light,2,"The color matches the photos. The rug sheds constantly, our vacuum is full every day. Support offered a partial refund, which helped. Really sturdy for the price. We are returning it.",quality_defect,not_stated,yes
+R5310,Furniture,bed frame,3,Bought this for our new apartment. We had to drill our own holes to get the back panel on. We will see how it holds up.,hard_to_assemble,not_stated,no
+R5311,Furniture,accent chair,4,Looks great in our guest room. Ordered during the holiday sale.,none,not_stated,no
+R5312,Furniture,accent chair,3,"Calling this ""king size"" is generous, it barely covers a queen. Customer service sent a replacement part within a week. Save your money and look elsewhere.",not_as_described,no,yes
+R5315,Lighting,table lamp,5,"We get compliments on it all the time. Worth every penny, go for it.",none,yes,no
+R5316,Lighting,floor lamp,2,"Really sturdy for the price. Ordered during the holiday sale. The rug sheds constantly, our vacuum is full every day. Time will tell.",quality_defect,not_stated,no
+R5317,Furniture,bookshelf,1,"The cat has already claimed it. The rug sheds constantly, our vacuum is full every day. Support offered a partial refund, which helped. Feels well made and solid. I would not recommend this.",quality_defect,yes,yes
+R5318,Furniture,TV stand,5,Fits the space perfectly. We have had it for a month now. Already ordered a second one for the guest room.,none,yes,no
+R5320,Bedding,weighted blanket,1,"Thought I was getting velvet, it feels like cheap polyester. We will see how it holds up.",not_as_described,not_stated,no
+R5321,Bedding,weighted blanket,3,We have had it for a month now. The glass shade arrived in pieces. Called the support line and they shipped new pieces. We are returning it.,none,not_stated,yes
+R5322,Lighting,pendant light,3,Looks great in our home office. It does the job. No wobble at all once it was built. My sister liked it so much she bought one too.,quality_defect,not_stated,no
+R5323,Bedding,comforter set,3,One of the legs was cracked when we opened the box. We contacted customer service and are still waiting to hear back. Save your money and look elsewhere.,damaged_in_shipping,no,yes
+R5324,Lighting,ceiling fan,4,Really sturdy for the price. Took about a week to arrive. Highly recommend.,none,yes,no
+R5325,Furniture,office chair,3,Feels well made and solid. Assembly was easier than expected. Only three of the four legs were in the package. The color matches the photos. Save your money and look elsewhere.,missing_parts,no,no
+R5326,Furniture,accent chair,4,"Ordered during the holiday sale. Looks like the carrier dropped it, the corner is split. I would not hesitate to recommend it.",none,yes,no
+R5327,Lighting,floor lamp,4,There was no hardware bag at all. Highly recommend.,none,yes,no
+R5328,Furniture,office chair,4,The color matches the photos. Ordered during the holiday sale. Time will tell.,none,not_stated,no
+R5329,Lighting,ceiling fan,4,"My husband was skeptical but even he likes it. Bought this for our new apartment. Instructions show six shelves, we received five. Customer service sent a replacement part within a week. Would definitely buy again.",none,yes,yes
+R5330,Furniture,TV stand,4,Really sturdy for the price. Would definitely buy again.,none,yes,no
+R5331,Lighting,ceiling fan,2,Not a single scratch on it. The drawer runners broke the second week. Do not buy this.,damaged_in_shipping,no,no
+R5332,Rugs,area rug,3,"Really sturdy for the price. We have had it for a month now. The delivery guys clearly did not care, there is a chunk taken out of the side. The cat has already claimed it.",none,not_stated,no
+R5333,Bedding,sheet set,3,Height is about four inches lower than what the specs claim. It wobbles no matter how much we tighten it. We will see how it holds up.,quality_defect,not_stated,no
+R5334,Furniture,bookshelf,2,The cat has already claimed it. Reviews said parts were missing but ours was complete. You really need two people and a lot of patience to build this. Time will tell.,missing_parts,not_stated,no
+R5335,Furniture,nightstand,5,The color matches the photos.,none,not_stated,no
+R5336,Lighting,ceiling fan,2,Reviews said parts were missing but ours was complete. Putting it together took us four hours and the instructions were only pictures. I would not recommend this.,missing_parts,yes,no
+R5338,Furniture,bed frame,3,The color matches the photos. The finish is already peeling off the top. The color matches the photos.,quality_defect,not_stated,no
+R5339,Furniture,dining table,2,The color matches the photos. Putting it together took us four hours and the instructions were only pictures. The drawer runners broke the second week. Wish I had bought something else.,hard_to_assemble,no,no
+R5340,Furniture,bed frame,2,It does the job. Step 7 of the instructions makes no sense. Only three of the four legs were in the package. We are returning it.,missing_parts,not_stated,yes
+R5341,Furniture,TV stand,2,Honestly nicer than the one we saw in a showroom. Pretty average overall. Cushions went flat almost immediately. The chat agent was helpful and set up a return.,none,not_stated,yes
+R5342,Bedding,sheet set,3,Feels well made and solid. Reviews said parts were missing but ours was complete. I would recommend it to a friend.,missing_parts,yes,no
+R5344,Furniture,nightstand,1,"Looks like the carrier dropped it, the corner is split. There was no hardware bag at all.",none,not_stated,no
+R5345,Lighting,ceiling fan,5,Delivery was quicker than expected. We have had it for a month now. Reviews said parts were missing but ours was complete. Still deciding whether to keep it.,missing_parts,not_stated,no
+R5346,Lighting,floor lamp,1,"Looks like the carrier dropped it, the corner is split. The light started flickering after a few days. Customer service sent a replacement part within a week. Would never order this again.",quality_defect,no,yes
+R5347,Furniture,dining table,3,There was no hardware bag at all. Called the support line and they shipped new pieces.,none,not_stated,yes
+R5349,Furniture,TV stand,1,We get compliments on it all the time. Ordered during the holiday sale. Step 7 of the instructions makes no sense. The chat agent was helpful and set up a return. We will see how it holds up.,none,not_stated,yes
+R5350,Furniture,accent chair,3,"Feels well made and solid. Took about a week to arrive. I was worried it would arrive damaged, but it was packed really well.",damaged_in_shipping,not_stated,no
+R5351,Rugs,runner rug,4,Honestly nicer than the one we saw in a showroom. We will see how it holds up.,none,not_stated,no
+R5352,Bedding,weighted blanket,1,Honestly nicer than the one we saw in a showroom. No wobble at all once it was built. The listing says solid wood but it is clearly particle board. Called the support line and they shipped new pieces. We will see how it holds up.,quality_defect,not_stated,yes
+R5354,Rugs,runner rug,1,"The color matches the photos. We have had it for a month now. Thought I was getting velvet, it feels like cheap polyester. Support offered a partial refund, which helped. We will see how it holds up.",not_as_described,not_stated,yes
+R5355,Furniture,dining table,1,We could not finish because a support bracket was not included.,none,not_stated,yes
+R5357,Furniture,nightstand,4,The cat has already claimed it. Already ordered a second one for the guest room.,none,yes,no
+R5359,Furniture,dining table,5,"The color matches the photos. Bought this for our new apartment. I was worried it would arrive damaged, but it was packed really well. I would not hesitate to recommend it.",damaged_in_shipping,yes,no
+R5360,Lighting,floor lamp,3,"The rug sheds constantly, our vacuum is full every day. The pre-drilled holes did not line up, so assembly was a nightmare. Highly recommend.",hard_to_assemble,yes,no
+R5361,Lighting,floor lamp,1,"Ordered during the holiday sale. Instructions show six shelves, we received five. Called the support line and they shipped new pieces. It is going back.",none,no,yes
+R5362,Lighting,ceiling fan,4,Fits the space perfectly. We have had it for a month now. Would definitely buy again.,none,yes,no
+R5363,Lighting,ceiling fan,5,"My husband was skeptical but even he likes it. We put it together in about 20 minutes, the instructions were clear. Worth every penny, go for it.",none,yes,no
+R5364,Furniture,bed frame,1,The box was short two of the bolts we needed. Time will tell.,none,not_stated,no
+R5365,Rugs,area rug,4,"We get compliments on it all the time. We put it together in about 20 minutes, the instructions were clear.",none,not_stated,no
+R5366,Furniture,dining table,4,We get compliments on it all the time.,none,not_stated,no
+R5367,Bedding,sheet set,3,Honestly nicer than the one we saw in a showroom. It does the job. I would recommend it to a friend.,none,yes,no
+R5368,Lighting,ceiling fan,1,Color is exactly as described in the listing. The light started flickering after a few days. I would not recommend this.,quality_defect,yes,no
+R5369,Furniture,dining table,5,Delivery was quicker than expected. Reviews said parts were missing but ours was complete. I would not hesitate to recommend it.,missing_parts,yes,no
+R5370,Rugs,runner rug,4,We get compliments on it all the time. Pretty average overall. Time will tell.,none,not_stated,no
+R5371,Rugs,area rug,2,My husband was skeptical but even he likes it. It does the job. Height is about four inches lower than what the specs claim. Fits the space perfectly. Time will tell.,none,not_stated,no
+R5372,Furniture,office chair,1,The cat has already claimed it. Took about a week to arrive. The light started flickering after a few days. Save your money and look elsewhere.,quality_defect,no,no
+R5373,Lighting,pendant light,4,We get compliments on it all the time. The product page said machine washable but the tag says dry clean only. Feels well made and solid.,not_as_described,not_stated,no
+R5374,Furniture,bed frame,4,"The color matches the photos. We put it together in about 20 minutes, the instructions were clear. Time will tell.",none,not_stated,no
+R5375,Furniture,sofa,2,"Really sturdy for the price. Calling this ""king size"" is generous, it barely covers a queen. Fits the space perfectly. It is going back.",not_as_described,no,no
+R5376,Furniture,accent chair,1,Delivery was quicker than expected. Cushions went flat almost immediately. The cat has already claimed it. Do not buy this.,none,no,no
+R5378,Furniture,accent chair,5,The color matches the photos. Bought this for our new apartment. Time will tell.,none,not_stated,no
+R5380,Bedding,weighted blanket,1,Exactly the style we wanted for the guest room. The light started flickering after a few days. Time will tell.,quality_defect,not_stated,no
+R5381,Furniture,dining table,5,We get compliments on it all the time. Already ordered a second one for the guest room.,none,yes,no
+R5382,Bedding,comforter set,2,Half the tabletop was chipped before we even took it out of the packaging. The color matches the photos. Still deciding whether to keep it.,damaged_in_shipping,not_stated,no
+R5383,Lighting,table lamp,5,Honestly nicer than the one we saw in a showroom. Ordered during the holiday sale. I would not hesitate to recommend it.,none,yes,no
+R5384,Rugs,runner rug,3,"Fits the space perfectly. Pretty average overall. Worth every penny, go for it.",none,yes,no
+R5386,Rugs,area rug,2,The glass shade arrived in pieces.,none,not_stated,no
+R5388,Rugs,area rug,4,Really sturdy for the price. My sister liked it so much she bought one too.,none,not_stated,no
+R5389,Furniture,dining table,1,"Instructions show six shelves, we received five. Customer service sent a replacement part within a week. Fits the space perfectly. Save your money and look elsewhere.",none,no,yes
+R5390,Furniture,sofa,4,Honestly nicer than the one we saw in a showroom. Pretty average overall. My sister liked it so much she bought one too.,none,not_stated,no
+R5391,Rugs,area rug,5,Fits the space perfectly. Took about a week to arrive. Would definitely buy again.,none,yes,no
+R5392,Lighting,pendant light,5,Really sturdy for the price. I would not hesitate to recommend it.,none,yes,no
+R5393,Furniture,TV stand,5,"Reviews said parts were missing but ours was complete. Calling this ""king size"" is generous, it barely covers a queen. Called the support line and they shipped new pieces. Already ordered a second one for the guest room.",missing_parts,yes,yes
+R5394,Lighting,table lamp,1,"Took about a week to arrive. Looks like the carrier dropped it, the corner is split. Customer service sent a replacement part within a week.",none,not_stated,yes
+R5395,Rugs,runner rug,4,Delivery was quicker than expected. Pretty average overall. Highly recommend.,none,yes,no
+R5396,Bedding,comforter set,5,Really sturdy for the price. No wobble at all once it was built. Still deciding whether to keep it.,quality_defect,not_stated,no
+R5397,Furniture,office chair,4,Cushions went flat almost immediately. Would definitely buy again.,none,yes,no
+R5398,Rugs,area rug,4,Nothing was missing from the box. One of the legs was cracked when we opened the box. The chat agent was helpful and set up a return. Wish I had bought something else.,damaged_in_shipping,no,yes
+R5399,Lighting,ceiling fan,4,My husband was skeptical but even he likes it. Time will tell.,none,not_stated,no
+R5400,Bedding,weighted blanket,2,Pretty average overall. The box was crushed on one corner and the frame underneath was dented. After three weeks the fabric started pilling badly. Wish I had bought something else.,damaged_in_shipping,no,no
